@@ -42,6 +42,22 @@ numpy, scipy and matplotlib for the plain scripts. The scripts find the newest A
 `C:\Program Files\Keysight` or `D:\`; set `HPEESOF_DIR` if yours is elsewhere. Nothing from Keysight is
 included or redistributed.
 
+## What it runs and what it sends
+
+Everything runs on your machine. The plugin has no hooks, no MCP server of its own, and no network code.
+
+- **Runs:** your ADS install's own Python (through `run_ads.ps1`), Momentum and RFPro solves, and
+  Momentum's far-field step (`adsMomWrapper`). `ads_show.py` starts Keysight's `ads-mcp.exe` from your ADS
+  install and talks to it over stdio. The plain-Python scripts need numpy, scipy and matplotlib.
+- **Reads:** your designs, the results ADS writes, and the S-parameter files you point it at.
+  `run_ads.ps1` reads the FlexNet licence server setting from the Windows registry (the
+  `FLEXlm License Manager` key that Keysight License Manager writes) when `ADS_LICENSE_FILE` is unset.
+  `ads_api.py` reads the installed ADS and EMPro Python packages and help files to build a local API index.
+- **Writes:** ADS workspaces, solver runs, pictures and reports in the folders you pass; `ads_api.txt`
+  next to where you run it. Keep that file to yourself: it quotes Keysight's documentation.
+- **Sends:** nothing. The only network traffic is ADS's own licence checkout to the licence server you
+  already use.
+
 ## Try it
 
 From a clone of this repo:

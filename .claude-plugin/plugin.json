@@ -1,9 +1,23 @@
 {
   "name": "ads-em",
+  "displayName": "ADS EM",
   "version": "0.2.0",
   "description": "Headless Keysight ADS Momentum and RFPro runs for antennas, feeds and RF boards, with physics checks (passivity, sweep coverage, port order, far-field normalisation) on every result.",
-  "author": { "name": "yatroph" },
+  "author": {
+    "name": "yatroph"
+  },
+  "icon": "./assets/icon.png",
   "repository": "https://github.com/yatroph/ads-em-skill",
+  "documentationUrl": "https://github.com/yatroph/ads-em-skill#readme",
+  "supportUrl": "https://github.com/yatroph/ads-em-skill/issues",
   "license": "MIT",
-  "keywords": ["keysight", "ads", "momentum", "rfpro", "antenna", "rf", "em-simulation"]
+  "keywords": [
+    "keysight",
+    "ads",
+    "momentum",
+    "rfpro",
+    "antenna",
+    "rf",
+    "em-simulation"
+  ]
 }
