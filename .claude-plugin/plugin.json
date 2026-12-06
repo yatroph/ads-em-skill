@@ -6,7 +6,7 @@
   "author": {
     "name": "yatroph"
   },
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/yatroph/ads-em-skill",
   "documentationUrl": "https://github.com/yatroph/ads-em-skill#readme",
   "supportUrl": "https://github.com/yatroph/ads-em-skill/issues",
