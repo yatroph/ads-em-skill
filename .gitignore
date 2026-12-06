@@ -1,0 +1,9 @@
+ads_api.txt
+snap/
+__pycache__/
+*.pyc
+de_sim.cfg
+hpeesofsim.cfg
+.pytest_cache/
+ff_*/
+farfield_*.json

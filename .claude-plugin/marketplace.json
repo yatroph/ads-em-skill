@@ -1,0 +1,13 @@
+{
+  "name": "ads-em-skill",
+  "description": "Claude Code skill for antenna and RF board EM simulation in Keysight ADS.",
+  "owner": { "name": "yatroph" },
+  "plugins": [
+    {
+      "name": "ads-em",
+      "description": "Headless Keysight ADS Momentum and RFPro runs for antennas, feeds and RF boards, with physics checks on every result.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}
